@@ -22,14 +22,14 @@
 
 ## GitHub Activity
 <!--RECENT_ACTIVITY:start-->
-1. ✔️ Closed issue [#283](https://github.com/sHedC/homeassistant-mastertherm/issues/283) in [sHedC/homeassistant-mastertherm](https://github.com/sHedC/homeassistant-mastertherm)
+1. ✌️ Released [Release 1.3.6](https://github.com/sHedC/homeassistant-mastertherm/releases/tag/1.3.6) in [sHedC/homeassistant-mastertherm](https://github.com/sHedC/homeassistant-mastertherm)
 2. ✌️ Released [Release 1.3.5](https://github.com/sHedC/homeassistant-mastertherm/releases/tag/1.3.5) in [sHedC/homeassistant-mastertherm](https://github.com/sHedC/homeassistant-mastertherm)
 3. ✌️ Released [Release 2.3.5](https://github.com/sHedC/python-masterthermconnect/releases/tag/2.3.5) in [sHedC/python-masterthermconnect](https://github.com/sHedC/python-masterthermconnect)
 4. ✌️ Released [1.3.4](https://github.com/sHedC/homeassistant-mastertherm/releases/tag/1.3.4) in [sHedC/homeassistant-mastertherm](https://github.com/sHedC/homeassistant-mastertherm)
 5. ✌️ Released [Release 1.3.4 Beta 1](https://github.com/sHedC/homeassistant-mastertherm/releases/tag/1.3.4-b1) in [sHedC/homeassistant-mastertherm](https://github.com/sHedC/homeassistant-mastertherm)
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Friday, December 11th, 2026, 5:24:50 PM
+Last Updated: Saturday, December 12th, 2026, 8:53:37 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## GitHub Stats
